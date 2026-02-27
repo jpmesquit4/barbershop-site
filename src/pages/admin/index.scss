@@ -1,0 +1,82 @@
+main {
+  padding: 0px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+
+  h1 {
+    text-align: center;
+    margin-bottom: 8px;
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: #1e293b;
+  }
+
+  input[type="time"] {
+    width: 100%;
+    padding: 14px 16px;
+    border-radius: 10px;
+    border: 1px solid #d1d5db;
+    font-size: 0.95rem;
+    background-color: #f9fafb;
+    transition: all 0.2s ease;
+
+    &:focus {
+      outline: none;
+      border-color: #222;
+      background-color: #fff;
+      box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.15);
+    }
+  }
+
+  label {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: #374151;
+    padding: 12px 14px;
+    border-radius: 10px;
+    background: #f9fafb;
+    border: 1px solid #e5e7eb;
+
+    input[type="checkbox"] {
+      appearance: none;
+      width: 20px;
+      height: 20px;
+      border-radius: 6px;
+      border: 2px solid #222;
+      cursor: pointer;
+      position: relative;
+      transition: all 0.2s ease;
+
+      &:checked {
+        background-color: #222;
+      }
+
+      &:checked::after {
+        content: "✓";
+        color: white;
+        font-size: 14px;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -55%);
+      }
+    }
+  }
+
+  button {
+    margin-top: 10px;
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: 600;
+    background: #222;
+    color: #fff;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+}
